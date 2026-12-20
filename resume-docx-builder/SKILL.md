@@ -9,6 +9,14 @@ A technical recipe for clean, two-page, ATS-friendly resumes. Content decisions 
 
 **Content source rule:** every word on the resume comes from the user's confirmed evidence bank. If it doesn't exist yet, run the discovery interview first (see the `job-search-strategist` skill). Don't reuse wording or numbers from any template or example. Section headings, capability rows and subsection themes are chosen to fit the user's own profession and target role. The layout below is the stable part; the structure of the content is not.
 
+## Content guardrails (check every build)
+
+- **Retired claims and banned terms:** keep the user's list (figures they corrected, internal code names, version numbers or terms they don't want shown) and `grep` the PDF text for each one before sending.
+- **Same fact, same wording** across every variant and every form already submitted.
+- **Titles:** the functional title can describe the role, but never claim a title the user didn't hold. Background-check forms take the official designation, so the resume must not contradict it.
+- **Production status:** don't present prototypes or personal automations as production systems.
+- **Show first:** title line, summary and capability rows go to the user in chat for approval before the file is built.
+
 ## Stack
 
 - **Build:** Node with `docx` (docx-js), run with `NODE_PATH=$(npm root -g) node build.js`.
