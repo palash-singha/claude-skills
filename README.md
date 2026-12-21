@@ -1,6 +1,6 @@
 # Claude Skills for Job Seekers
 
-Four [Claude skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) built from a real job switch: a layoff with a fixed end date, a soft market, competing offers, interviewing with an offer in hand, joining one company and moving to another within weeks. They turn an AI assistant into a disciplined partner for the whole journey, not just the resume.
+Four [Claude skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) built from real job-search experience: tight deadlines, soft markets, competing offers, interviewing with an offer in hand, and switching jobs smoothly. They turn an AI assistant into a disciplined partner for the whole journey, not just the resume.
 
 ## The journey
 
@@ -27,6 +27,24 @@ job-switch-onboarding
 | [`resume-docx-builder`](resume-docx-builder/SKILL.md) | Generate clean, two-page, ATS-friendly resumes as Word and PDF, with layout fixes, content guardrails and visual checks. |
 | [`offer-evaluator`](offer-evaluator/SKILL.md) | Normalise offers like for like (fixed, variable, PF, gratuity, joining bonus), compute monthly take-home (includes an India calculator script), read offer-letter clauses before signing, negotiate on facts, handle competing deadlines, and decide with a switch rule. |
 | [`job-switch-onboarding`](job-switch-onboarding/SKILL.md) | Review a separation or settlement, resign cleanly (even during probation), collect letters and PF records, turn the new employer's emails into one tracker, prepare background-check forms and documents, and plan the first 90 days. |
+
+## How this is different
+
+There's no shortage of AI job tools. Most of them automate the mechanics: auto-apply, scrape listings, rewrite your resume until it echoes the job description. These skills focus on judgment instead: what actually moves the needle and what turns out to be noise.
+
+- **Judgment, not automation.** Helps you decide *what* to say and *where* to aim, not just how many applications to fire off.
+- **Won't parrot the job description.** Tailoring keeps your real strengths visible. A resume that mirrors the JD word for word reads as desperate, and recruiters notice.
+- **Stories *and* numbers.** Quantified wins where they're real, plain-English impact where they aren't. No forced metrics, no filler.
+- **The whole journey.** From the first search to your first 90 days in the new role, not just the resume.
+- **Free and open.** No sign-up, no browser extension. Your career details stay in your own Claude conversation.
+
+### What it doesn't do
+
+- Apply to jobs on your behalf
+- Scrape LinkedIn or contact people for you
+- Promise interviews in X days
+
+If you want a tool that does the busywork for you, there are plenty of good ones. Use this one when you want to get the strategy right first.
 
 ## Works for any background
 
