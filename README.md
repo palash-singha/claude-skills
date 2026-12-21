@@ -1,6 +1,6 @@
 # Claude Skills for Job Seekers
 
-Four [Claude skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) built from a real job switch: a layoff with a fixed end date, a soft market, competing offers, interviewing with an offer in hand, joining one company and moving to another within weeks. They turn an AI assistant into a disciplined partner for the whole journey, not just the resume.
+Four [Claude skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) built from real job-search experience: tight deadlines, soft markets, competing offers, interviewing with an offer in hand, and switching jobs smoothly. They turn an AI assistant into a disciplined partner for the whole journey, not just the resume.
 
 ## The journey
 
